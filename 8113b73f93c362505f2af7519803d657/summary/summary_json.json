@@ -7,8 +7,8 @@
       "sys_id": "a2b3bb7f93c362505f2af7519803d68e",
       "name": "Update Description",
       "table": "x_snc_storytosol_0_requirement",
-      "trigger": "Before Insert/Update, when Short description changes",
-      "action": "Copies 'Short Description' to 'Description'.",
+      "trigger": "Before Insert",
+      "action": "Updates Description field whenever there is a Insert in the table",
       "active": true
     },
     {
